@@ -1,0 +1,6 @@
+{
+  "name": "DRIFT UZ",
+  "description": "Uzbekistan Car Culture — Realistic 3D Online Drift Simulator with authentic Chevrolet fleet, full tuning studio, and live multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
